@@ -39,24 +39,26 @@ IB Diploma student at Dhirubhai Ambani International School, Mumbai. I build AI 
 ### 🗣️ ENGin Conversational AI: English speaking practice
 [`ENGin_Conversational_AI`](https://github.com/tvishaaprabhu/ENGin_Conversational_AI) · [`BPES_Spoken_AI_Agent`](https://github.com/tvishaaprabhu/BPES_Spoken_AI_Agent)
 
-- Voice-based conversation partner for Ukrainian students practicing English, modeled on the ENGin volunteer program
-- Adjusts to the learner's CEFR level; built with GPT, Whisper and text-to-speech on Streamlit
-- First version was built for students at a government school in Mumbai
+- Started from volunteering with ENGin since March 2024, teaching conversational English to Ukrainian students every week
+- First version, SpeakUp, runs at the Bombay Presidency Education Society (BPES) in Mumbai, where there aren't enough teachers for the number of students: 14 conversation topics, spoken feedback on grammar and vocabulary, and a teacher dashboard with progress reports
+- Rebuilt for ENGin as a peer conversation partner for intermediate and advanced learners at CEFR levels; a version is now being implemented at ENGin
+- Built with Whisper, GPT and text-to-speech on Streamlit
+- Received a Bronze Award from ENGin
 
 ### Other projects
 - [`MRI-Image-Viewer`](https://github.com/tvishaaprabhu/MRI-Image-Viewer): Streamlit MRI viewer with DICOM support, denoising and K-Means segmentation
-- [`bully_alert`](https://github.com/tvishaaprabhu/bully_alert): Flutter app for reporting bullying
+- [`bully_alert`](https://github.com/tvishaaprabhu/bully_alert): Flutter anti-bullying app with anonymous reporting and a distress alert that notifies parents and teachers; 1st place at my school's coding competition
 - [`tvishaas-travels`](https://github.com/tvishaaprabhu/tvishaas-travels): photo site with a shuffle grid and a world map of polaroids
 
 ---
 
 ## Tools I use
 
-- **Languages:** Python, JavaScript, C++, Dart
+- **Languages:** Python, JavaScript, C++, Dart, Swift
 - **ML and vision:** PyTorch, TensorFlow/Keras, scikit-learn, XGBoost, OpenCV, Grad-CAM, MedSAM
 - **Data:** Google Earth Engine, pandas, pydicom, Jupyter
-- **Apps:** Streamlit, Firebase, Flutter, GitHub Pages
-- **Hardware:** ESP32 air quality sensors, FRC robot mechanisms
+- **Apps:** Streamlit, Firebase, Flutter, GitHub Pages, OpenAI API (GPT, Whisper, TTS)
+- **Hardware and CAD:** ESP32 air quality sensors, Onshape, FRC robot mechanisms
 
 ---
 
