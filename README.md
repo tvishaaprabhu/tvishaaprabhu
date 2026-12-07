@@ -56,10 +56,15 @@ IB Diploma student at Dhirubhai Ambani International School, Mumbai. I build AI 
 - Rebuilt for ENGin as a peer conversation partner leveled by CEFR
 - Built with Whisper, GPT and text-to-speech on Streamlit
 
-### Other projects
-- [`bully_alert`](https://github.com/tvishaaprabhu/bully_alert): Flutter anti-bullying app with anonymous reporting and a distress alert to parents and teachers; 1st place at my school's coding competition
-- [`MRI-Image-Viewer`](https://github.com/tvishaaprabhu/MRI-Image-Viewer): Streamlit MRI viewer with DICOM support, denoising and K-Means segmentation
-- [`tvishaas-travels`](https://github.com/tvishaaprabhu/tvishaas-travels): photo site with a shuffle grid and a world map of polaroids
+### 🛡️ Bully Alert: anonymous bullying reports and distress alerts
+[`bully_alert`](https://github.com/tvishaaprabhu/bully_alert)
+
+- Built as a Mental Health Champion with the MPower organization at my previous school, ABWA
+- Students report bullying anonymously through a reporting form and can attach photos or files as evidence
+- A distress alert lets a student text or call a parent or teacher in one tap, sharing their current location
+- Includes sign-up with email verification, student profiles and a page explaining what counts as bullying
+- Built with Flutter and Firebase (Auth, Firestore, Storage)
+- Won 1st place at my school's coding competition; being published on the Google Play Store
 
 ---
 
@@ -72,14 +77,17 @@ IB Diploma student at Dhirubhai Ambani International School, Mumbai. I build AI 
 
 ## Tools I use
 
-- **Languages:** Python, JavaScript, C, Dart, Swift
-- **ML and vision:** PyTorch, TensorFlow/Keras, scikit-learn, XGBoost, OpenCV, YOLOv8, ByteTrack, Grad-CAM, MedSAM
-- **Data:** Google Earth Engine, pandas, pydicom, Jupyter
-- **Apps:** Streamlit, FastAPI, Firebase, Flutter, GitHub Pages, OpenAI API (GPT, Whisper, TTS)
-- **Hardware and CAD:** air quality sensors, Onshape, FRC robot mechanisms
+- **Languages:** Python, Dart, HTML, CSS, JavaScript
+- **Machine learning:** PyTorch, torchvision, scikit-learn, XGBoost, SHAP
+- **Computer vision:** OpenCV, scikit-image, YOLOv8 (Ultralytics), ByteTrack, ResNet, Grad-CAM, MedSAM (Segment Anything)
+- **Data and geospatial:** Google Earth Engine (CAMS, MAIAC AOD, Sentinel-5P, ERA5-Land), pandas, NumPy, Matplotlib, Jupyter, Google Colab
+- **Medical imaging:** pydicom, nibabel (DICOM and NIfTI)
+- **AI APIs:** OpenAI (GPT, Whisper, text-to-speech)
+- **Apps and backends:** Streamlit, Gradio, FastAPI, Flutter, Firebase (Auth, Firestore, Storage), Docker, Render, GitHub Pages, Git LFS
+- **Hardware and CAD:** air quality sensors (PM2.5, PM10, CO₂, temperature, humidity), Onshape, FRC robot mechanisms
 
 ---
 
 ## Contact
 
-📫 tvishaaprabhu@gmail.com · 🌐 [Galli-Glow](https://tvishaaprabhu.github.io/galli-glow/)
+📫 tvishaaprabhu@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/tvishaa-prabhu-b64a18383/) · 🌐 [Galli-Glow](https://tvishaaprabhu.github.io/galli-glow/)
